@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FoodShare">
+        <activity
+            android:name=".main.RequestDecisionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.NotificateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".donor.AddDonationActivity"
+            android:exported="false" />
+        <activity android:name=".donor.MyDonationsActivity" />
+        <activity android:name=".donor.EditDonationActivity" />
+        <activity
+            android:name=".admin.AdminPage"
+            android:exported="false" />
+        <activity
+            android:name=".profile.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.RegisterPage"
+            android:exported="false" />
+        <activity
+            android:name=".main.MainPage"
+            android:exported="false" />
+        <activity android:name=".recipient.BrowsingActivity" />
+        <activity android:name=".recipient.RequestFoodActivity" />
+        <activity android:name=".recipient.RequestHistoryActivity" />
+        <activity
+            android:name=".main.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

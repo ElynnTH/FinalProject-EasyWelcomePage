@@ -1,0 +1,28 @@
+[
+  {
+    "firstName": "Ryan",
+    "lastName": "Tran",
+    "email": "ryan@test.com",
+    "password": "123",
+    "donations": [
+      {"food": "Burger", "category": 1, "quantity": 5},
+      {"food": "Pizza", "category": 1, "quantity": 3},
+      {"food": "Sandwich", "category": 1, "quantity": 6},
+      {"food": "Fried Rice", "category": 1, "quantity": 8},
+      {"food": "Hotdog", "category": 1, "quantity": 4}
+    ]
+  },
+  {
+    "firstName": "Alice",
+    "lastName": "Smith",
+    "email": "alice@test.com",
+    "password": "123",
+    "donations": [
+      {"food": "Coke", "category": 2, "quantity": 10},
+      {"food": "Milk", "category": 2, "quantity": 7},
+      {"food": "Juice", "category": 2, "quantity": 5},
+      {"food": "Coffee", "category": 2, "quantity": 9},
+      {"food": "Smoothie", "category": 2, "quantity": 6}
+    ]
+  }
+]
